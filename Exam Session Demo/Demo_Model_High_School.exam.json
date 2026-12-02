@@ -1,0 +1,3980 @@
+{
+ "format": "iatc-exam-session",
+ "formatVersion": 1,
+ "meta": {
+  "id": "es-mwjdd50marlu6",
+  "createdAt": "2026-11-16T14:39:10.246Z",
+  "savedAt": "2026-11-16T14:54:46.634Z",
+  "saveCount": 3
+ },
+ "settings": {
+  "lang": "en"
+ },
+ "institution": {
+  "type": "general",
+  "name": "Demo Model High School",
+  "address": "College Road, Sylhet",
+  "code": "123456",
+  "headTitle": "Head Teacher",
+  "head": "Md. Abdul Karim",
+  "controller": "Nusrat Jahan",
+  "logo": "data:image/png;base64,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"
+ },
+ "classes": [
+  {
+   "id": "rmwjdd5gkrd50u",
+   "name": "9"
+  },
+  {
+   "id": "rmwjdd5gkawoxi",
+   "name": "10"
+  }
+ ],
+ "groups": [
+  {
+   "id": "rmwjdd5hfr6flg",
+   "code": "",
+   "name": "Science"
+  },
+  {
+   "id": "rmwjdd5ibvlca7",
+   "code": "",
+   "name": "Humanities"
+  },
+  {
+   "id": "rmwjdd5j6ayz6j",
+   "code": "",
+   "name": "Business Studies"
+  }
+ ],
+ "sections": [],
+ "subjects": [
+  {
+   "id": "rmwjdd5u397vvx",
+   "cls": "9",
+   "group": "",
+   "code": "101",
+   "name": "Bangla 1st Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3y2rqj",
+   "cls": "9",
+   "group": "",
+   "code": "102",
+   "name": "Bangla 2nd Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3ntm15",
+   "cls": "9",
+   "group": "",
+   "code": "107",
+   "name": "English 1st Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "",
+   "mcq": "",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3enai0",
+   "cls": "9",
+   "group": "",
+   "code": "108",
+   "name": "English 2nd Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "",
+   "mcq": "",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3sktqj",
+   "cls": "9",
+   "group": "",
+   "code": "109",
+   "name": "Mathematics",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u34czhh",
+   "cls": "9",
+   "group": "",
+   "code": "111",
+   "name": "Islam and Moral Education",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3o4jb7",
+   "cls": "9",
+   "group": "",
+   "code": "154",
+   "name": "Information and Communication Technology",
+   "full": "50",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "120",
+   "cq": "",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3ko05p",
+   "cls": "9",
+   "group": "Science",
+   "code": "150",
+   "name": "Bangladesh and Global Studies",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u38xchr",
+   "cls": "9",
+   "group": "Science",
+   "code": "136",
+   "name": "Physics",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3arta8",
+   "cls": "9",
+   "group": "Science",
+   "code": "137",
+   "name": "Chemistry",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3agr4o",
+   "cls": "9",
+   "group": "Science",
+   "code": "138",
+   "name": "Biology",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u36k0qi",
+   "cls": "9",
+   "group": "Science",
+   "code": "126",
+   "name": "Higher Mathematics",
+   "full": "100",
+   "pass": "",
+   "type": "optional",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3ps58x",
+   "cls": "9",
+   "group": "Humanities",
+   "code": "127",
+   "name": "General Science",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3i6mj6",
+   "cls": "9",
+   "group": "Humanities",
+   "code": "153",
+   "name": "History of Bangladesh and World Civilization",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3k3b5g",
+   "cls": "9",
+   "group": "Humanities",
+   "code": "110",
+   "name": "Geography and Environment",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3j4th9",
+   "cls": "9",
+   "group": "Humanities",
+   "code": "140",
+   "name": "Civics and Citizenship",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u353zsk",
+   "cls": "9",
+   "group": "Humanities",
+   "code": "134",
+   "name": "Agriculture Studies",
+   "full": "100",
+   "pass": "",
+   "type": "optional",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3k9m2x",
+   "cls": "9",
+   "group": "Business Studies",
+   "code": "127",
+   "name": "General Science",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3jqoop",
+   "cls": "9",
+   "group": "Business Studies",
+   "code": "146",
+   "name": "Accounting",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3rn90c",
+   "cls": "9",
+   "group": "Business Studies",
+   "code": "152",
+   "name": "Finance and Banking",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3t0sqw",
+   "cls": "9",
+   "group": "Business Studies",
+   "code": "143",
+   "name": "Business Entrepreneurship",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u36t4kc",
+   "cls": "9",
+   "group": "Business Studies",
+   "code": "134",
+   "name": "Agriculture Studies",
+   "full": "100",
+   "pass": "",
+   "type": "optional",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3uv8iw",
+   "cls": "10",
+   "group": "",
+   "code": "101",
+   "name": "Bangla 1st Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3xgf9u",
+   "cls": "10",
+   "group": "",
+   "code": "102",
+   "name": "Bangla 2nd Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3h6h2r",
+   "cls": "10",
+   "group": "",
+   "code": "107",
+   "name": "English 1st Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "",
+   "mcq": "",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u39wrzw",
+   "cls": "10",
+   "group": "",
+   "code": "108",
+   "name": "English 2nd Paper",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "",
+   "mcq": "",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u368mdn",
+   "cls": "10",
+   "group": "",
+   "code": "109",
+   "name": "Mathematics",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3z69n5",
+   "cls": "10",
+   "group": "",
+   "code": "111",
+   "name": "Islam and Moral Education",
+   "full": "100",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u39dpt9",
+   "cls": "10",
+   "group": "",
+   "code": "154",
+   "name": "Information and Communication Technology",
+   "full": "50",
+   "pass": "",
+   "type": "compulsory",
+   "duration": "120",
+   "cq": "",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u36tvri",
+   "cls": "10",
+   "group": "Science",
+   "code": "150",
+   "name": "Bangladesh and Global Studies",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u309309",
+   "cls": "10",
+   "group": "Science",
+   "code": "136",
+   "name": "Physics",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3bp0x6",
+   "cls": "10",
+   "group": "Science",
+   "code": "137",
+   "name": "Chemistry",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u376zln",
+   "cls": "10",
+   "group": "Science",
+   "code": "138",
+   "name": "Biology",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3y8khb",
+   "cls": "10",
+   "group": "Science",
+   "code": "126",
+   "name": "Higher Mathematics",
+   "full": "100",
+   "pass": "",
+   "type": "optional",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3e5k61",
+   "cls": "10",
+   "group": "Humanities",
+   "code": "127",
+   "name": "General Science",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3iahgp",
+   "cls": "10",
+   "group": "Humanities",
+   "code": "153",
+   "name": "History of Bangladesh and World Civilization",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u35u0gs",
+   "cls": "10",
+   "group": "Humanities",
+   "code": "110",
+   "name": "Geography and Environment",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3v3567",
+   "cls": "10",
+   "group": "Humanities",
+   "code": "140",
+   "name": "Civics and Citizenship",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3n5vm6",
+   "cls": "10",
+   "group": "Humanities",
+   "code": "134",
+   "name": "Agriculture Studies",
+   "full": "100",
+   "pass": "",
+   "type": "optional",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3anguc",
+   "cls": "10",
+   "group": "Business Studies",
+   "code": "127",
+   "name": "General Science",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u331561",
+   "cls": "10",
+   "group": "Business Studies",
+   "code": "146",
+   "name": "Accounting",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3t0ojh",
+   "cls": "10",
+   "group": "Business Studies",
+   "code": "152",
+   "name": "Finance and Banking",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u36fyxl",
+   "cls": "10",
+   "group": "Business Studies",
+   "code": "143",
+   "name": "Business Entrepreneurship",
+   "full": "100",
+   "pass": "",
+   "type": "elective",
+   "duration": "180",
+   "cq": "70",
+   "mcq": "30",
+   "prac": "",
+   "teacher": ""
+  },
+  {
+   "id": "rmwjdd5u3ka2gk",
+   "cls": "10",
+   "group": "Business Studies",
+   "code": "134",
+   "name": "Agriculture Studies",
+   "full": "100",
+   "pass": "",
+   "type": "optional",
+   "duration": "180",
+   "cq": "50",
+   "mcq": "25",
+   "prac": "25",
+   "teacher": ""
+  }
+ ],
+ "teachers": [
+  {
+   "id": "rmwjdd672vr02j",
+   "name": "Md. Abdul Karim",
+   "short": "A.K",
+   "designation": "Head Teacher",
+   "subject": "Mathematics",
+   "mobile": "",
+   "duty": "no"
+  },
+  {
+   "id": "rmwjdd672dw07z",
+   "name": "Nusrat Jahan",
+   "short": "N.J",
+   "designation": "Assistant Head Teacher",
+   "subject": "English 1st Paper",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd672igop1",
+   "name": "Rafiqul Islam",
+   "short": "R.I",
+   "designation": "Assistant Teacher",
+   "subject": "Bangla 1st Paper",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd672j2xy1",
+   "name": "Shamima Akter",
+   "short": "S.A",
+   "designation": "Assistant Teacher",
+   "subject": "Physics",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd672ml8p5",
+   "name": "Jahangir Alam",
+   "short": "J.A",
+   "designation": "Assistant Teacher",
+   "subject": "Chemistry",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd672plnv2",
+   "name": "Farzana Begum",
+   "short": "F.B",
+   "designation": "Assistant Teacher",
+   "subject": "Biology",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd67226cok",
+   "name": "Mizanur Rahman",
+   "short": "M.R",
+   "designation": "Assistant Teacher",
+   "subject": "Accounting",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd67212ads",
+   "name": "Taslima Khatun",
+   "short": "T.K",
+   "designation": "Assistant Teacher",
+   "subject": "Islam and Moral Education",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd672pdyie",
+   "name": "Sohel Rana",
+   "short": "S.R",
+   "designation": "Assistant Teacher",
+   "subject": "Information and Communication Technology",
+   "mobile": "",
+   "duty": "yes"
+  },
+  {
+   "id": "rmwjdd672jq8ld",
+   "name": "Ayesha Siddika",
+   "short": "A.S",
+   "designation": "Assistant Teacher",
+   "subject": "Geography and Environment",
+   "mobile": "",
+   "duty": "yes"
+  }
+ ],
+ "grading": null,
+ "exam": {
+  "name": "Half-Yearly Examination",
+  "year": "2026",
+  "session": "2026",
+  "startDate": "2026-12-01",
+  "offDays": [
+   5
+  ],
+  "shifts": [
+   {
+    "id": "s1",
+    "name": "Morning",
+    "start": "10:00"
+   }
+  ],
+  "setupInit": true,
+  "holidays": [],
+  "classes": [],
+  "defaultDuration": "180",
+  "publishDate": "2026-11-20",
+  "resultDate": "2026-12-28"
+ },
+ "routine": [
+  {
+   "key": "9|101",
+   "date": "2026-12-01",
+   "shift": "s1"
+  },
+  {
+   "key": "9|102",
+   "date": "2026-12-02",
+   "shift": "s1"
+  },
+  {
+   "key": "9|107",
+   "date": "2026-12-03",
+   "shift": "s1"
+  },
+  {
+   "key": "9|108",
+   "date": "2026-12-05",
+   "shift": "s1"
+  },
+  {
+   "key": "9|109",
+   "date": "2026-12-06",
+   "shift": "s1"
+  },
+  {
+   "key": "9|111",
+   "date": "2026-12-07",
+   "shift": "s1"
+  },
+  {
+   "key": "9|154",
+   "date": "2026-12-08",
+   "shift": "s1"
+  },
+  {
+   "key": "9|150",
+   "date": "2026-12-09",
+   "shift": "s1"
+  },
+  {
+   "key": "9|136",
+   "date": "2026-12-10",
+   "shift": "s1"
+  },
+  {
+   "key": "9|137",
+   "date": "2026-12-12",
+   "shift": "s1"
+  },
+  {
+   "key": "9|138",
+   "date": "2026-12-13",
+   "shift": "s1"
+  },
+  {
+   "key": "9|126",
+   "date": "2026-12-14",
+   "shift": "s1"
+  },
+  {
+   "key": "9|127",
+   "date": "2026-12-09",
+   "shift": "s1"
+  },
+  {
+   "key": "9|153",
+   "date": "2026-12-10",
+   "shift": "s1"
+  },
+  {
+   "key": "9|110",
+   "date": "2026-12-12",
+   "shift": "s1"
+  },
+  {
+   "key": "9|140",
+   "date": "2026-12-13",
+   "shift": "s1"
+  },
+  {
+   "key": "9|134",
+   "date": "2026-12-14",
+   "shift": "s1"
+  },
+  {
+   "key": "9|146",
+   "date": "2026-12-10",
+   "shift": "s1"
+  },
+  {
+   "key": "9|152",
+   "date": "2026-12-12",
+   "shift": "s1"
+  },
+  {
+   "key": "9|143",
+   "date": "2026-12-13",
+   "shift": "s1"
+  },
+  {
+   "key": "10|101",
+   "date": "2026-12-01",
+   "shift": "s1"
+  },
+  {
+   "key": "10|102",
+   "date": "2026-12-02",
+   "shift": "s1"
+  },
+  {
+   "key": "10|107",
+   "date": "2026-12-03",
+   "shift": "s1"
+  },
+  {
+   "key": "10|108",
+   "date": "2026-12-05",
+   "shift": "s1"
+  },
+  {
+   "key": "10|109",
+   "date": "2026-12-06",
+   "shift": "s1"
+  },
+  {
+   "key": "10|111",
+   "date": "2026-12-07",
+   "shift": "s1"
+  },
+  {
+   "key": "10|154",
+   "date": "2026-12-08",
+   "shift": "s1"
+  },
+  {
+   "key": "10|150",
+   "date": "2026-12-09",
+   "shift": "s1"
+  },
+  {
+   "key": "10|136",
+   "date": "2026-12-10",
+   "shift": "s1"
+  },
+  {
+   "key": "10|137",
+   "date": "2026-12-12",
+   "shift": "s1"
+  },
+  {
+   "key": "10|138",
+   "date": "2026-12-13",
+   "shift": "s1"
+  },
+  {
+   "key": "10|126",
+   "date": "2026-12-14",
+   "shift": "s1"
+  },
+  {
+   "key": "10|127",
+   "date": "2026-12-09",
+   "shift": "s1"
+  },
+  {
+   "key": "10|153",
+   "date": "2026-12-10",
+   "shift": "s1"
+  },
+  {
+   "key": "10|110",
+   "date": "2026-12-12",
+   "shift": "s1"
+  },
+  {
+   "key": "10|140",
+   "date": "2026-12-13",
+   "shift": "s1"
+  },
+  {
+   "key": "10|134",
+   "date": "2026-12-14",
+   "shift": "s1"
+  },
+  {
+   "key": "10|146",
+   "date": "2026-12-10",
+   "shift": "s1"
+  },
+  {
+   "key": "10|152",
+   "date": "2026-12-12",
+   "shift": "s1"
+  },
+  {
+   "key": "10|143",
+   "date": "2026-12-13",
+   "shift": "s1"
+  }
+ ],
+ "students": [
+  {
+   "id": "rmwjdd7huohx1e",
+   "roll": "901",
+   "name": "Nayeem Islam",
+   "father": "Md. Nurul Islam",
+   "mother": "Salma Rani Das",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "01/11/2011",
+   "reg": "",
+   "mobile": "01765805171",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huvcut4",
+   "roll": "902",
+   "name": "Sakib Hasan",
+   "father": "Md. Kamal Ali",
+   "mother": "Shahana Akter",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "12/06/2011",
+   "reg": "",
+   "mobile": "01750512102",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huic7rc",
+   "roll": "903",
+   "name": "Arif Hossain",
+   "father": "Md. Harun Uddin",
+   "mother": "Kulsum Begum",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "18/09/2011",
+   "reg": "",
+   "mobile": "01739207934",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hue385o",
+   "roll": "904",
+   "name": "Tanvir Ahmed",
+   "father": "Md. Rafiq Das",
+   "mother": "Rokeya Akter",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "01/12/2011",
+   "reg": "",
+   "mobile": "01749505484",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huhho71",
+   "roll": "905",
+   "name": "Jannatul Ferdous",
+   "father": "Md. Kamal Das",
+   "mother": "Shahana Begum",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "13/10/2011",
+   "reg": "",
+   "mobile": "01774416889",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hufivjc",
+   "roll": "906",
+   "name": "Mehedi Hasan",
+   "father": "Md. Jashim Uddin",
+   "mother": "Shahana Rani Das",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "13/09/2011",
+   "reg": "",
+   "mobile": "01734714533",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hunqysb",
+   "roll": "907",
+   "name": "Tasnim Jahan",
+   "father": "Golam Talukdar",
+   "mother": "Momtaz Begum",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "19/04/2011",
+   "reg": "",
+   "mobile": "01717313932",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huettje",
+   "roll": "908",
+   "name": "Imran Khan",
+   "father": "Abdul Rahman",
+   "mother": "Salma Rani Das",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "16/03/2011",
+   "reg": "",
+   "mobile": "01764708126",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hur09j9",
+   "roll": "909",
+   "name": "Lamia Rahman",
+   "father": "Abul Uddin",
+   "mother": "Momtaz Rani Das",
+   "cls": "9",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "23/09/2011",
+   "reg": "",
+   "mobile": "01733689519",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7husisfl",
+   "roll": "910",
+   "name": "Fahim Chowdhury",
+   "father": "Md. Harun Sarkar",
+   "mother": "Nasima Rani Das",
+   "cls": "9",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "26/07/2011",
+   "reg": "",
+   "mobile": "01758125246",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huhx4tk",
+   "roll": "911",
+   "name": "Shuvo Das",
+   "father": "Abul Islam",
+   "mother": "Nasima Begum",
+   "cls": "9",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "02/03/2011",
+   "reg": "",
+   "mobile": "01787998874",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu6mn35",
+   "roll": "912",
+   "name": "Mim Akter",
+   "father": "Md. Selim Das",
+   "mother": "Jahanara Rani Das",
+   "cls": "9",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "12/04/2011",
+   "reg": "",
+   "mobile": "01734911442",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huihy8v",
+   "roll": "913",
+   "name": "Jubayer Rahman",
+   "father": "Md. Jashim Das",
+   "mother": "Jahanara Rani Das",
+   "cls": "9",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "26/07/2011",
+   "reg": "",
+   "mobile": "01774871749",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hurvy2g",
+   "roll": "914",
+   "name": "Nusrat Sultana",
+   "father": "Abdul Islam",
+   "mother": "Kulsum Rani Das",
+   "cls": "9",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "26/02/2011",
+   "reg": "",
+   "mobile": "01758847902",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu41ag2",
+   "roll": "915",
+   "name": "Sadia Islam",
+   "father": "Md. Harun Islam",
+   "mother": "Momtaz Khatun",
+   "cls": "9",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "14/12/2011",
+   "reg": "",
+   "mobile": "01764309920",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu2eov1",
+   "roll": "916",
+   "name": "Tanjila Akter",
+   "father": "Md. Nurul Islam",
+   "mother": "Momtaz Akter",
+   "cls": "9",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "04/04/2011",
+   "reg": "",
+   "mobile": "01755205206",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hugoi8b",
+   "roll": "917",
+   "name": "Riya Das",
+   "father": "Md. Shah Das",
+   "mother": "Rahima Begum",
+   "cls": "9",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "01/08/2011",
+   "reg": "",
+   "mobile": "01777932180",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hur9kiz",
+   "roll": "918",
+   "name": "Farhana Yasmin",
+   "father": "Md. Harun Uddin",
+   "mother": "Parveen Khatun",
+   "cls": "9",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "08/02/2011",
+   "reg": "",
+   "mobile": "01783359230",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7humwdtb",
+   "roll": "919",
+   "name": "Sumaiya Akter",
+   "father": "Abdul Rahman",
+   "mother": "Nasima Akter",
+   "cls": "9",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "05/01/2011",
+   "reg": "",
+   "mobile": "01742069571",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huxwwxb",
+   "roll": "920",
+   "name": "Rakib Uddin",
+   "father": "Md. Selim Talukdar",
+   "mother": "Momtaz Khatun",
+   "cls": "9",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "18/04/2011",
+   "reg": "",
+   "mobile": "01763482774",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huttj68",
+   "roll": "1001",
+   "name": "Maisha Tabassum",
+   "father": "Md. Nurul Sarkar",
+   "mother": "Salma Begum",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "27/06/2010",
+   "reg": "",
+   "mobile": "01786741219",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu10wcv",
+   "roll": "1002",
+   "name": "Tarek Aziz",
+   "father": "Md. Kamal Mia",
+   "mother": "Rahima Rani Das",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "11/11/2010",
+   "reg": "",
+   "mobile": "01740758128",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu44uto",
+   "roll": "1003",
+   "name": "Mahfuz Alam",
+   "father": "Md. Jashim Ahmed",
+   "mother": "Salma Rani Das",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "15/10/2010",
+   "reg": "",
+   "mobile": "01783027895",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hurtx6k",
+   "roll": "1004",
+   "name": "Hridoy Talukdar",
+   "father": "Md. Shah Hossain",
+   "mother": "Parveen Khatun",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "14/10/2010",
+   "reg": "",
+   "mobile": "01745153375",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu7h6wp",
+   "roll": "1005",
+   "name": "Rumana Begum",
+   "father": "Md. Jashim Talukdar",
+   "mother": "Hasina Begum",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "18/07/2010",
+   "reg": "",
+   "mobile": "01704583896",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu38p6v",
+   "roll": "1006",
+   "name": "Sabbir Ahmed",
+   "father": "Abul Hossain",
+   "mother": "Rahima Begum",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "15/11/2010",
+   "reg": "",
+   "mobile": "01725303973",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huuaty5",
+   "roll": "1007",
+   "name": "Nahid Hasan",
+   "father": "Md. Jashim Mia",
+   "mother": "Rokeya Khatun",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "26/09/2010",
+   "reg": "",
+   "mobile": "01718484701",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hughy2l",
+   "roll": "1008",
+   "name": "Priya Rani Roy",
+   "father": "Md. Shah Hossain",
+   "mother": "Shahana Akter",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "14/09/2010",
+   "reg": "",
+   "mobile": "01755577787",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hux33d8",
+   "roll": "1009",
+   "name": "Yasin Arafat",
+   "father": "Md. Nurul Sarkar",
+   "mother": "Nasima Khatun",
+   "cls": "10",
+   "group": "Science",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "12/03/2010",
+   "reg": "",
+   "mobile": "01735358813",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hujtmsg",
+   "roll": "1010",
+   "name": "Israt Jahan",
+   "father": "Md. Jashim Das",
+   "mother": "Shahana Akter",
+   "cls": "10",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "15/03/2010",
+   "reg": "",
+   "mobile": "01743726695",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hurvvge",
+   "roll": "1011",
+   "name": "Tahmina Akter",
+   "father": "Md. Harun Das",
+   "mother": "Momtaz Begum",
+   "cls": "10",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "17/09/2010",
+   "reg": "",
+   "mobile": "01736753198",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu43l64",
+   "roll": "1012",
+   "name": "Afsana Mimi",
+   "father": "Md. Nurul Ali",
+   "mother": "Hasina Begum",
+   "cls": "10",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "03/08/2010",
+   "reg": "",
+   "mobile": "01786661596",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hucf7bc",
+   "roll": "1013",
+   "name": "Habiba Khatun",
+   "father": "Md. Kamal Sarkar",
+   "mother": "Jahanara Khatun",
+   "cls": "10",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "01/06/2010",
+   "reg": "",
+   "mobile": "01721039853",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu6cca2",
+   "roll": "1014",
+   "name": "Sharmin Sultana",
+   "father": "Md. Kamal Rahman",
+   "mother": "Parveen Khatun",
+   "cls": "10",
+   "group": "Humanities",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "04/10/2010",
+   "reg": "",
+   "mobile": "01796101576",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu2twft",
+   "roll": "1015",
+   "name": "Emon Sarkar",
+   "father": "Md. Rafiq Rahman",
+   "mother": "Parveen Khatun",
+   "cls": "10",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "19/05/2010",
+   "reg": "",
+   "mobile": "01775541950",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7huettz9",
+   "roll": "1016",
+   "name": "Rifat Mia",
+   "father": "Md. Rafiq Rahman",
+   "mother": "Rokeya Begum",
+   "cls": "10",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "26/05/2010",
+   "reg": "",
+   "mobile": "01712942714",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hunysr5",
+   "roll": "1017",
+   "name": "Zahid Hasan",
+   "father": "Golam Hossain",
+   "mother": "Salma Begum",
+   "cls": "10",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "25/06/2010",
+   "reg": "",
+   "mobile": "01796953291",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hu1i8ia",
+   "roll": "1018",
+   "name": "Sanjida Akter",
+   "father": "Md. Shah Uddin",
+   "mother": "Jahanara Akter",
+   "cls": "10",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "09/10/2010",
+   "reg": "",
+   "mobile": "01708578530",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hulec1d",
+   "roll": "1019",
+   "name": "Asif Mahmud",
+   "father": "Md. Rafiq Ahmed",
+   "mother": "Rokeya Akter",
+   "cls": "10",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "M",
+   "dob": "09/02/2010",
+   "reg": "",
+   "mobile": "01701861671",
+   "sit": true,
+   "extra": {}
+  },
+  {
+   "id": "rmwjdd7hukika0",
+   "roll": "1020",
+   "name": "Mahmuda Khanam",
+   "father": "Golam Islam",
+   "mother": "Shahana Begum",
+   "cls": "10",
+   "group": "Business Studies",
+   "section": "",
+   "session": "2026",
+   "gender": "F",
+   "dob": "02/02/2010",
+   "reg": "",
+   "mobile": "01731571416",
+   "sit": true,
+   "extra": {}
+  }
+ ],
+ "halls": [
+  {
+   "id": "hmwjdd7t0bj8t",
+   "name": "Room 101",
+   "benches": "10",
+   "perBench": "2",
+   "cols": "3"
+  },
+  {
+   "id": "hmwjdd80v0ob6",
+   "name": "Room 102",
+   "benches": "10",
+   "perBench": "2",
+   "cols": "3"
+  }
+ ],
+ "seatPlan": [],
+ "duties": [
+  {
+   "key": "2026-12-01|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672dw07z"
+   ]
+  },
+  {
+   "key": "2026-12-01|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672j2xy1"
+   ]
+  },
+  {
+   "key": "2026-12-02|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672ml8p5"
+   ]
+  },
+  {
+   "key": "2026-12-02|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672plnv2"
+   ]
+  },
+  {
+   "key": "2026-12-03|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd67226cok"
+   ]
+  },
+  {
+   "key": "2026-12-03|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd67212ads"
+   ]
+  },
+  {
+   "key": "2026-12-05|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672pdyie"
+   ]
+  },
+  {
+   "key": "2026-12-05|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672jq8ld"
+   ]
+  },
+  {
+   "key": "2026-12-06|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672igop1"
+   ]
+  },
+  {
+   "key": "2026-12-06|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672jq8ld"
+   ]
+  },
+  {
+   "key": "2026-12-07|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672igop1"
+   ]
+  },
+  {
+   "key": "2026-12-07|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672j2xy1"
+   ]
+  },
+  {
+   "key": "2026-12-08|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672ml8p5"
+   ]
+  },
+  {
+   "key": "2026-12-08|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672plnv2"
+   ]
+  },
+  {
+   "key": "2026-12-09|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd67226cok"
+   ]
+  },
+  {
+   "key": "2026-12-09|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd67212ads"
+   ]
+  },
+  {
+   "key": "2026-12-10|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672pdyie"
+   ]
+  },
+  {
+   "key": "2026-12-10|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672dw07z"
+   ]
+  },
+  {
+   "key": "2026-12-12|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672dw07z"
+   ]
+  },
+  {
+   "key": "2026-12-12|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672igop1"
+   ]
+  },
+  {
+   "key": "2026-12-13|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672j2xy1"
+   ]
+  },
+  {
+   "key": "2026-12-13|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd672ml8p5"
+   ]
+  },
+  {
+   "key": "2026-12-14|0",
+   "hall": "hmwjdd7t0bj8t",
+   "t": [
+    "rmwjdd672plnv2"
+   ]
+  },
+  {
+   "key": "2026-12-14|0",
+   "hall": "hmwjdd80v0ob6",
+   "t": [
+    "rmwjdd67226cok"
+   ]
+  }
+ ],
+ "admit": {
+  "design": "board"
+ },
+ "marks": {
+  "rmwjdd7huohx1e": {
+   "9|101": {
+    "cq": "56",
+    "mcq": "22"
+   },
+   "9|102": {
+    "cq": "63",
+    "mcq": "30"
+   },
+   "9|107": {
+    "m": "100"
+   },
+   "9|108": {
+    "m": "81"
+   },
+   "9|109": {
+    "cq": "60",
+    "mcq": "28"
+   },
+   "9|111": {
+    "cq": "68",
+    "mcq": "21"
+   },
+   "9|154": {
+    "mcq": "21",
+    "prac": "23"
+   },
+   "9|150": {
+    "cq": "64",
+    "mcq": "26"
+   },
+   "9|136": {
+    "cq": "48",
+    "mcq": "18",
+    "prac": "21"
+   },
+   "9|137": {
+    "cq": "44",
+    "mcq": "25",
+    "prac": "20"
+   },
+   "9|138": {
+    "cq": "40",
+    "mcq": "25",
+    "prac": "18"
+   },
+   "9|126": {
+    "cq": "48",
+    "mcq": "25",
+    "prac": "20"
+   }
+  },
+  "rmwjdd7huvcut4": {
+   "9|101": {
+    "cq": "35",
+    "mcq": "23"
+   },
+   "9|102": {
+    "cq": "49",
+    "mcq": "13"
+   },
+   "9|107": {
+    "m": "69"
+   },
+   "9|108": {
+    "m": "51"
+   },
+   "9|109": {
+    "cq": "52",
+    "mcq": "18"
+   },
+   "9|111": {
+    "cq": "36",
+    "mcq": "18"
+   },
+   "9|154": {
+    "mcq": "17",
+    "prac": "11"
+   },
+   "9|150": {
+    "cq": "44",
+    "mcq": "13"
+   },
+   "9|136": {
+    "cq": "22",
+    "mcq": "13",
+    "prac": "16"
+   },
+   "9|137": {
+    "cq": "32",
+    "mcq": "10",
+    "prac": "15"
+   },
+   "9|138": {
+    "cq": "26",
+    "mcq": "13",
+    "prac": "12"
+   },
+   "9|126": {
+    "cq": "27",
+    "mcq": "12",
+    "prac": "11"
+   }
+  },
+  "rmwjdd7huic7rc": {
+   "9|101": {
+    "cq": "17",
+    "mcq": "16"
+   },
+   "9|102": {
+    "cq": "31",
+    "mcq": "14"
+   },
+   "9|107": {
+    "m": "59"
+   },
+   "9|108": {
+    "m": "54"
+   },
+   "9|109": {
+    "cq": "22",
+    "mcq": "7"
+   },
+   "9|111": {
+    "cq": "31",
+    "mcq": "12"
+   },
+   "9|154": {
+    "mcq": "15",
+    "prac": "7"
+   },
+   "9|150": {
+    "cq": "34",
+    "mcq": "8"
+   },
+   "9|136": {
+    "cq": "15",
+    "mcq": "6",
+    "prac": "14"
+   },
+   "9|137": {
+    "cq": "28",
+    "mcq": "14",
+    "prac": "9"
+   },
+   "9|138": {
+    "cq": "22",
+    "mcq": "13",
+    "prac": "6"
+   },
+   "9|126": {
+    "cq": "28",
+    "mcq": "12",
+    "prac": "8"
+   }
+  },
+  "rmwjdd7hue385o": {
+   "9|101": {
+    "cq": "70",
+    "mcq": "29"
+   },
+   "9|102": {
+    "cq": "70",
+    "mcq": "30"
+   },
+   "9|107": {
+    "m": "100"
+   },
+   "9|108": {
+    "m": "84"
+   },
+   "9|109": {
+    "cq": "70",
+    "mcq": "30"
+   },
+   "9|111": {
+    "cq": "54",
+    "mcq": "30"
+   },
+   "9|154": {
+    "mcq": "20",
+    "prac": "19"
+   },
+   "9|150": {
+    "cq": "58",
+    "mcq": "28"
+   },
+   "9|136": {
+    "cq": "45",
+    "mcq": "22",
+    "prac": "25"
+   },
+   "9|137": {
+    "cq": "46",
+    "mcq": "19",
+    "prac": "23"
+   },
+   "9|138": {
+    "cq": "37",
+    "mcq": "25",
+    "prac": "25"
+   },
+   "9|126": {
+    "cq": "50",
+    "mcq": "25",
+    "prac": "24"
+   }
+  },
+  "rmwjdd7huhho71": {
+   "9|101": {
+    "cq": "20",
+    "mcq": "2"
+   },
+   "9|102": {
+    "cq": "13",
+    "mcq": "10"
+   },
+   "9|107": {
+    "m": "9"
+   },
+   "9|108": {
+    "m": "33"
+   },
+   "9|109": {
+    "cq": "30",
+    "mcq": "1"
+   },
+   "9|111": {
+    "cq": "8",
+    "mcq": "11"
+   },
+   "9|154": {
+    "mcq": "7",
+    "prac": "6"
+   },
+   "9|150": {
+    "cq": "29",
+    "mcq": "5"
+   },
+   "9|136": {
+    "cq": "21",
+    "mcq": "6",
+    "prac": "7"
+   },
+   "9|137": {
+    "cq": "5",
+    "mcq": "6",
+    "prac": "2"
+   },
+   "9|138": {
+    "cq": "16",
+    "mcq": "4",
+    "prac": "3"
+   },
+   "9|126": {
+    "cq": "2",
+    "mcq": "7",
+    "prac": "9"
+   }
+  },
+  "rmwjdd7hufivjc": {
+   "9|101": {
+    "cq": "62",
+    "mcq": "19"
+   },
+   "9|102": {
+    "cq": "45",
+    "mcq": "18"
+   },
+   "9|107": {
+    "m": "69"
+   },
+   "9|108": {
+    "m": "92"
+   },
+   "9|109": {
+    "cq": "55",
+    "mcq": "26"
+   },
+   "9|111": {
+    "cq": "55",
+    "mcq": "27"
+   },
+   "9|154": {
+    "mcq": "17",
+    "prac": "21"
+   },
+   "9|150": {
+    "cq": "59",
+    "mcq": "26"
+   },
+   "9|136": {
+    "cq": "37",
+    "mcq": "20",
+    "prac": "14"
+   },
+   "9|137": {
+    "cq": "33",
+    "mcq": "15",
+    "prac": "14"
+   },
+   "9|138": {
+    "cq": "29",
+    "mcq": "20",
+    "prac": "20"
+   },
+   "9|126": {
+    "cq": "42",
+    "mcq": "22",
+    "prac": "14"
+   }
+  },
+  "rmwjdd7hunqysb": {
+   "9|101": {
+    "cq": "36",
+    "mcq": "15"
+   },
+   "9|102": {
+    "cq": "47",
+    "mcq": "14"
+   },
+   "9|107": {
+    "m": "82"
+   },
+   "9|108": {
+    "m": "62"
+   },
+   "9|109": {
+    "cq": "55",
+    "mcq": "22"
+   },
+   "9|111": {
+    "cq": "41",
+    "mcq": "20"
+   },
+   "9|154": {
+    "mcq": "17",
+    "prac": "14"
+   },
+   "9|150": {
+    "cq": "56",
+    "mcq": "14"
+   },
+   "9|136": {
+    "cq": "32",
+    "mcq": "19",
+    "prac": "18"
+   },
+   "9|137": {
+    "cq": "31",
+    "mcq": "17",
+    "prac": "12"
+   },
+   "9|138": {
+    "cq": "37",
+    "mcq": "12",
+    "prac": "16"
+   },
+   "9|126": {
+    "cq": "28",
+    "mcq": "18",
+    "prac": "13"
+   }
+  },
+  "rmwjdd7huettje": {
+   "9|101": {
+    "cq": "39",
+    "mcq": "18"
+   },
+   "9|102": {
+    "cq": "36",
+    "mcq": "22"
+   },
+   "9|107": {
+    "m": "64"
+   },
+   "9|108": {
+    "m": "58"
+   },
+   "9|109": {
+    "cq": "35",
+    "mcq": "14"
+   },
+   "9|111": {
+    "cq": "40",
+    "mcq": "22"
+   },
+   "9|154": {
+    "mcq": "19",
+    "prac": "17"
+   },
+   "9|150": {
+    "cq": "36",
+    "mcq": "21"
+   },
+   "9|136": {
+    "cq": "31",
+    "mcq": "12",
+    "prac": "14"
+   },
+   "9|137": {
+    "cq": "30",
+    "mcq": "17",
+    "prac": "14"
+   },
+   "9|138": {
+    "cq": "26",
+    "mcq": "11",
+    "prac": "12"
+   },
+   "9|126": {
+    "cq": "36",
+    "mcq": "12",
+    "prac": "15"
+   }
+  },
+  "rmwjdd7hur09j9": {
+   "9|101": {
+    "cq": "37",
+    "mcq": "25"
+   },
+   "9|102": {
+    "cq": "46",
+    "mcq": "14"
+   },
+   "9|107": {
+    "m": "55"
+   },
+   "9|108": {
+    "m": "61"
+   },
+   "9|109": {
+    "cq": "41",
+    "mcq": "13"
+   },
+   "9|111": {
+    "cq": "50",
+    "mcq": "21"
+   },
+   "9|154": {
+    "mcq": "14",
+    "prac": "18"
+   },
+   "9|150": {
+    "cq": "56",
+    "mcq": "24"
+   },
+   "9|136": {
+    "cq": "38",
+    "mcq": "20",
+    "prac": "17"
+   },
+   "9|137": {
+    "cq": "32",
+    "mcq": "13",
+    "prac": "14"
+   },
+   "9|138": {
+    "cq": "28",
+    "mcq": "20",
+    "prac": "18"
+   },
+   "9|126": {
+    "cq": "22",
+    "mcq": "16",
+    "prac": "13"
+   }
+  },
+  "rmwjdd7husisfl": {
+   "9|101": {
+    "cq": "43",
+    "mcq": "19"
+   },
+   "9|102": {
+    "cq": "50",
+    "mcq": "21"
+   },
+   "9|107": {
+    "m": "72"
+   },
+   "9|108": {
+    "m": "57"
+   },
+   "9|109": {
+    "cq": "27",
+    "mcq": "20"
+   },
+   "9|111": {
+    "cq": "44",
+    "mcq": "19"
+   },
+   "9|154": {
+    "mcq": "19",
+    "prac": "13"
+   },
+   "9|127": {
+    "cq": "48",
+    "mcq": "21"
+   },
+   "9|153": {
+    "cq": "41",
+    "mcq": "19"
+   },
+   "9|110": {
+    "cq": "37",
+    "mcq": "18"
+   },
+   "9|140": {
+    "cq": "32",
+    "mcq": "21"
+   },
+   "9|134": {
+    "cq": "39",
+    "mcq": "11",
+    "prac": "19"
+   }
+  },
+  "rmwjdd7huhx4tk": {
+   "9|101": {
+    "cq": "25",
+    "mcq": "16"
+   },
+   "9|102": {
+    "cq": "39",
+    "mcq": "9"
+   },
+   "9|107": {
+    "m": "45"
+   },
+   "9|108": {
+    "m": "49"
+   },
+   "9|109": {
+    "cq": "36",
+    "mcq": "10"
+   },
+   "9|111": {
+    "cq": "20",
+    "mcq": "20"
+   },
+   "9|154": {
+    "mcq": "7",
+    "prac": "13"
+   },
+   "9|127": {
+    "cq": "34",
+    "mcq": "11"
+   },
+   "9|153": {
+    "cq": "46",
+    "mcq": "14"
+   },
+   "9|110": {
+    "cq": "38",
+    "mcq": "13"
+   },
+   "9|140": {
+    "cq": "28",
+    "mcq": "14"
+   },
+   "9|134": {
+    "cq": "24",
+    "mcq": "10",
+    "prac": "10"
+   }
+  },
+  "rmwjdd7hu6mn35": {
+   "9|101": {
+    "cq": "23",
+    "mcq": "14"
+   },
+   "9|102": {
+    "cq": "30",
+    "mcq": "18"
+   },
+   "9|107": {
+    "m": "47"
+   },
+   "9|108": {
+    "m": "43"
+   },
+   "9|109": {
+    "cq": "AB",
+    "mcq": "AB"
+   },
+   "9|111": {
+    "cq": "28",
+    "mcq": "15"
+   },
+   "9|154": {
+    "mcq": "15",
+    "prac": "16"
+   },
+   "9|127": {
+    "cq": "40",
+    "mcq": "16"
+   },
+   "9|153": {
+    "cq": "34",
+    "mcq": "15"
+   },
+   "9|110": {
+    "cq": "44",
+    "mcq": "20"
+   },
+   "9|140": {
+    "cq": "37",
+    "mcq": "19"
+   },
+   "9|134": {
+    "cq": "33",
+    "mcq": "13",
+    "prac": "12"
+   }
+  },
+  "rmwjdd7huihy8v": {
+   "9|101": {
+    "cq": "37",
+    "mcq": "12"
+   },
+   "9|102": {
+    "cq": "42",
+    "mcq": "21"
+   },
+   "9|107": {
+    "m": "68"
+   },
+   "9|108": {
+    "m": "77"
+   },
+   "9|109": {
+    "cq": "53",
+    "mcq": "18"
+   },
+   "9|111": {
+    "cq": "51",
+    "mcq": "19"
+   },
+   "9|154": {
+    "mcq": "19",
+    "prac": "19"
+   },
+   "9|127": {
+    "cq": "27",
+    "mcq": "14"
+   },
+   "9|153": {
+    "cq": "39",
+    "mcq": "22"
+   },
+   "9|110": {
+    "cq": "30",
+    "mcq": "14"
+   },
+   "9|140": {
+    "cq": "51",
+    "mcq": "21"
+   },
+   "9|134": {
+    "cq": "33",
+    "mcq": "11",
+    "prac": "16"
+   }
+  },
+  "rmwjdd7hurvy2g": {
+   "9|101": {
+    "cq": "37",
+    "mcq": "19"
+   },
+   "9|102": {
+    "cq": "42",
+    "mcq": "20"
+   },
+   "9|107": {
+    "m": "46"
+   },
+   "9|108": {
+    "m": "62"
+   },
+   "9|109": {
+    "cq": "46",
+    "mcq": "13"
+   },
+   "9|111": {
+    "cq": "31",
+    "mcq": "21"
+   },
+   "9|154": {
+    "mcq": "17",
+    "prac": "15"
+   },
+   "9|127": {
+    "cq": "49",
+    "mcq": "22"
+   },
+   "9|153": {
+    "cq": "34",
+    "mcq": "15"
+   },
+   "9|110": {
+    "cq": "50",
+    "mcq": "13"
+   },
+   "9|140": {
+    "cq": "54",
+    "mcq": "20"
+   },
+   "9|134": {
+    "cq": "22",
+    "mcq": "11",
+    "prac": "16"
+   }
+  },
+  "rmwjdd7hu41ag2": {
+   "9|101": {
+    "cq": "56",
+    "mcq": "21"
+   },
+   "9|102": {
+    "cq": "55",
+    "mcq": "27"
+   },
+   "9|107": {
+    "m": "91"
+   },
+   "9|108": {
+    "m": "65"
+   },
+   "9|109": {
+    "cq": "52",
+    "mcq": "27"
+   },
+   "9|111": {
+    "cq": "40",
+    "mcq": "24"
+   },
+   "9|154": {
+    "mcq": "17",
+    "prac": "22"
+   },
+   "9|127": {
+    "cq": "41",
+    "mcq": "22"
+   },
+   "9|134": {
+    "cq": "36",
+    "mcq": "14",
+    "prac": "17"
+   },
+   "9|146": {
+    "cq": "61",
+    "mcq": "24"
+   },
+   "9|152": {
+    "cq": "60",
+    "mcq": "20"
+   },
+   "9|143": {
+    "cq": "38",
+    "mcq": "22"
+   }
+  },
+  "rmwjdd7hu2eov1": {
+   "9|101": {
+    "cq": "52",
+    "mcq": "23"
+   },
+   "9|102": {
+    "cq": "64",
+    "mcq": "19"
+   },
+   "9|107": {
+    "m": "67"
+   },
+   "9|108": {
+    "m": "97"
+   },
+   "9|109": {
+    "cq": "47",
+    "mcq": "19"
+   },
+   "9|111": {
+    "cq": "68",
+    "mcq": "22"
+   },
+   "9|154": {
+    "mcq": "19",
+    "prac": "23"
+   },
+   "9|127": {
+    "cq": "60",
+    "mcq": "29"
+   },
+   "9|134": {
+    "cq": "42",
+    "mcq": "19",
+    "prac": "24"
+   },
+   "9|146": {
+    "cq": "58",
+    "mcq": "19"
+   },
+   "9|152": {
+    "cq": "66",
+    "mcq": "26"
+   },
+   "9|143": {
+    "cq": "44",
+    "mcq": "18"
+   }
+  },
+  "rmwjdd7hugoi8b": {
+   "9|101": {
+    "cq": "30",
+    "mcq": "6"
+   },
+   "9|102": {
+    "cq": "17",
+    "mcq": "10"
+   },
+   "9|107": {
+    "m": "52"
+   },
+   "9|108": {
+    "m": "55"
+   },
+   "9|109": {
+    "cq": "23",
+    "mcq": "11"
+   },
+   "9|111": {
+    "cq": "15",
+    "mcq": "16"
+   },
+   "9|154": {
+    "mcq": "10",
+    "prac": "7"
+   },
+   "9|127": {
+    "cq": "32",
+    "mcq": "10"
+   },
+   "9|134": {
+    "cq": "18",
+    "mcq": "9",
+    "prac": "7"
+   },
+   "9|146": {
+    "cq": "21",
+    "mcq": "17"
+   },
+   "9|152": {
+    "cq": "14",
+    "mcq": "7"
+   },
+   "9|143": {
+    "cq": "17",
+    "mcq": "9"
+   }
+  },
+  "rmwjdd7hur9kiz": {
+   "9|101": {
+    "cq": "40",
+    "mcq": "17"
+   },
+   "9|102": {
+    "cq": "49",
+    "mcq": "18"
+   },
+   "9|107": {
+    "m": "46"
+   },
+   "9|108": {
+    "m": "43"
+   },
+   "9|109": {
+    "cq": "42",
+    "mcq": "15"
+   },
+   "9|111": {
+    "cq": "33",
+    "mcq": "20"
+   },
+   "9|154": {
+    "mcq": "14",
+    "prac": "14"
+   },
+   "9|127": {
+    "cq": "26",
+    "mcq": "13"
+   },
+   "9|134": {
+    "cq": "17",
+    "mcq": "14",
+    "prac": "9"
+   },
+   "9|146": {
+    "cq": "49",
+    "mcq": "17"
+   },
+   "9|152": {
+    "cq": "34",
+    "mcq": "18"
+   },
+   "9|143": {
+    "cq": "39",
+    "mcq": "15"
+   }
+  },
+  "rmwjdd7humwdtb": {
+   "9|101": {
+    "cq": "35",
+    "mcq": "10"
+   },
+   "9|102": {
+    "cq": "29",
+    "mcq": "9"
+   },
+   "9|107": {
+    "m": "44"
+   },
+   "9|108": {
+    "m": "35"
+   },
+   "9|109": {
+    "cq": "44",
+    "mcq": "9"
+   },
+   "9|111": {
+    "cq": "21",
+    "mcq": "20"
+   },
+   "9|154": {
+    "mcq": "15",
+    "prac": "12"
+   },
+   "9|127": {
+    "cq": "40",
+    "mcq": "19"
+   },
+   "9|134": {
+    "cq": "21",
+    "mcq": "9",
+    "prac": "17"
+   },
+   "9|146": {
+    "cq": "26",
+    "mcq": "17"
+   },
+   "9|152": {
+    "cq": "33",
+    "mcq": "11"
+   },
+   "9|143": {
+    "cq": "26",
+    "mcq": "19"
+   }
+  },
+  "rmwjdd7huxwwxb": {
+   "9|101": {
+    "cq": "38",
+    "mcq": "17"
+   },
+   "9|102": {
+    "cq": "43",
+    "mcq": "17"
+   },
+   "9|107": {
+    "m": "69"
+   },
+   "9|108": {
+    "m": "62"
+   },
+   "9|109": {
+    "cq": "43",
+    "mcq": "17"
+   },
+   "9|111": {
+    "cq": "27",
+    "mcq": "23"
+   },
+   "9|154": {
+    "mcq": "13",
+    "prac": "10"
+   },
+   "9|127": {
+    "cq": "40",
+    "mcq": "13"
+   },
+   "9|134": {
+    "cq": "24",
+    "mcq": "15",
+    "prac": "12"
+   },
+   "9|146": {
+    "cq": "39",
+    "mcq": "20"
+   },
+   "9|152": {
+    "cq": "27",
+    "mcq": "19"
+   },
+   "9|143": {
+    "cq": "41",
+    "mcq": "23"
+   }
+  },
+  "rmwjdd7huttj68": {
+   "10|101": {
+    "cq": "56",
+    "mcq": "27"
+   },
+   "10|102": {
+    "cq": "57",
+    "mcq": "24"
+   },
+   "10|107": {
+    "m": "76"
+   },
+   "10|108": {
+    "m": "90"
+   },
+   "10|109": {
+    "cq": "63",
+    "mcq": "27"
+   },
+   "10|111": {
+    "cq": "52",
+    "mcq": "29"
+   },
+   "10|154": {
+    "mcq": "17",
+    "prac": "15"
+   },
+   "10|150": {
+    "cq": "62",
+    "mcq": "19"
+   },
+   "10|136": {
+    "cq": "34",
+    "mcq": "18",
+    "prac": "17"
+   },
+   "10|137": {
+    "cq": "48",
+    "mcq": "15",
+    "prac": "22"
+   },
+   "10|138": {
+    "cq": "42",
+    "mcq": "22",
+    "prac": "16"
+   },
+   "10|126": {
+    "cq": "38",
+    "mcq": "21",
+    "prac": "18"
+   }
+  },
+  "rmwjdd7hu10wcv": {
+   "10|101": {
+    "cq": "43",
+    "mcq": "15"
+   },
+   "10|102": {
+    "cq": "46",
+    "mcq": "20"
+   },
+   "10|107": {
+    "m": "64"
+   },
+   "10|108": {
+    "m": "67"
+   },
+   "10|109": {
+    "cq": "38",
+    "mcq": "20"
+   },
+   "10|111": {
+    "cq": "21",
+    "mcq": "9"
+   },
+   "10|154": {
+    "mcq": "14",
+    "prac": "10"
+   },
+   "10|150": {
+    "cq": "20",
+    "mcq": "16"
+   },
+   "10|136": {
+    "cq": "15",
+    "mcq": "16",
+    "prac": "8"
+   },
+   "10|137": {
+    "cq": "28",
+    "mcq": "12",
+    "prac": "12"
+   },
+   "10|138": {
+    "cq": "24",
+    "mcq": "12",
+    "prac": "12"
+   },
+   "10|126": {
+    "cq": "15",
+    "mcq": "11",
+    "prac": "12"
+   }
+  },
+  "rmwjdd7hu44uto": {
+   "10|101": {
+    "cq": "22",
+    "mcq": "9"
+   },
+   "10|102": {
+    "cq": "31",
+    "mcq": "15"
+   },
+   "10|107": {
+    "m": "46"
+   },
+   "10|108": {
+    "m": "53"
+   },
+   "10|109": {
+    "cq": "24",
+    "mcq": "10"
+   },
+   "10|111": {
+    "cq": "25",
+    "mcq": "17"
+   },
+   "10|154": {
+    "mcq": "11",
+    "prac": "17"
+   },
+   "10|150": {
+    "cq": "38",
+    "mcq": "14"
+   },
+   "10|136": {
+    "cq": "14",
+    "mcq": "8",
+    "prac": "15"
+   },
+   "10|137": {
+    "cq": "34",
+    "mcq": "13",
+    "prac": "12"
+   },
+   "10|138": {
+    "cq": "19",
+    "mcq": "15",
+    "prac": "16"
+   },
+   "10|126": {
+    "cq": "17",
+    "mcq": "15",
+    "prac": "9"
+   }
+  },
+  "rmwjdd7hurtx6k": {
+   "10|101": {
+    "cq": "",
+    "mcq": ""
+   },
+   "10|102": {
+    "cq": "",
+    "mcq": ""
+   },
+   "10|107": {
+    "m": ""
+   },
+   "10|108": {
+    "m": ""
+   },
+   "10|109": {
+    "cq": "",
+    "mcq": ""
+   },
+   "10|111": {
+    "cq": "",
+    "mcq": ""
+   },
+   "10|154": {
+    "mcq": "",
+    "prac": ""
+   },
+   "10|150": {
+    "cq": "",
+    "mcq": ""
+   },
+   "10|136": {
+    "cq": "",
+    "mcq": "",
+    "prac": ""
+   },
+   "10|137": {
+    "cq": "",
+    "mcq": "",
+    "prac": ""
+   },
+   "10|138": {
+    "cq": "",
+    "mcq": "",
+    "prac": ""
+   },
+   "10|126": {
+    "cq": "",
+    "mcq": "",
+    "prac": ""
+   }
+  },
+  "rmwjdd7hu7h6wp": {
+   "10|101": {
+    "cq": "52",
+    "mcq": "23"
+   },
+   "10|102": {
+    "cq": "38",
+    "mcq": "26"
+   },
+   "10|107": {
+    "m": "85"
+   },
+   "10|108": {
+    "m": "67"
+   },
+   "10|109": {
+    "cq": "35",
+    "mcq": "14"
+   },
+   "10|111": {
+    "cq": "48",
+    "mcq": "16"
+   },
+   "10|154": {
+    "mcq": "21",
+    "prac": "12"
+   },
+   "10|150": {
+    "cq": "51",
+    "mcq": "26"
+   },
+   "10|136": {
+    "cq": "32",
+    "mcq": "18",
+    "prac": "16"
+   },
+   "10|137": {
+    "cq": "26",
+    "mcq": "14",
+    "prac": "15"
+   },
+   "10|138": {
+    "cq": "40",
+    "mcq": "20",
+    "prac": "22"
+   },
+   "10|126": {
+    "cq": "33",
+    "mcq": "16",
+    "prac": "21"
+   }
+  },
+  "rmwjdd7hu38p6v": {
+   "10|101": {
+    "cq": "37",
+    "mcq": "22"
+   },
+   "10|102": {
+    "cq": "42",
+    "mcq": "16"
+   },
+   "10|107": {
+    "m": "56"
+   },
+   "10|108": {
+    "m": "50"
+   },
+   "10|109": {
+    "cq": "47",
+    "mcq": "13"
+   },
+   "10|111": {
+    "cq": "36",
+    "mcq": "21"
+   },
+   "10|154": {
+    "mcq": "18",
+    "prac": "18"
+   },
+   "10|150": {
+    "cq": "41",
+    "mcq": "23"
+   },
+   "10|136": {
+    "cq": "35",
+    "mcq": "12",
+    "prac": "12"
+   },
+   "10|137": {
+    "cq": "29",
+    "mcq": "17",
+    "prac": "17"
+   },
+   "10|138": {
+    "cq": "29",
+    "mcq": "17",
+    "prac": "14"
+   },
+   "10|126": {
+    "cq": "32",
+    "mcq": "20",
+    "prac": "18"
+   }
+  },
+  "rmwjdd7huuaty5": {
+   "10|101": {
+    "cq": "51",
+    "mcq": "17"
+   },
+   "10|102": {
+    "cq": "32",
+    "mcq": "15"
+   },
+   "10|107": {
+    "m": "67"
+   },
+   "10|108": {
+    "m": "71"
+   },
+   "10|109": {
+    "cq": "35",
+    "mcq": "22"
+   },
+   "10|111": {
+    "cq": "45",
+    "mcq": "13"
+   },
+   "10|154": {
+    "mcq": "19",
+    "prac": "16"
+   },
+   "10|150": {
+    "cq": "46",
+    "mcq": "19"
+   },
+   "10|136": {
+    "cq": "34",
+    "mcq": "17",
+    "prac": "15"
+   },
+   "10|137": {
+    "cq": "30",
+    "mcq": "18",
+    "prac": "12"
+   },
+   "10|138": {
+    "cq": "33",
+    "mcq": "18",
+    "prac": "18"
+   },
+   "10|126": {
+    "cq": "38",
+    "mcq": "15",
+    "prac": "18"
+   }
+  },
+  "rmwjdd7hughy2l": {
+   "10|101": {
+    "cq": "25",
+    "mcq": "15"
+   },
+   "10|102": {
+    "cq": "21",
+    "mcq": "9"
+   },
+   "10|107": {
+    "m": "25"
+   },
+   "10|108": {
+    "m": "33"
+   },
+   "10|109": {
+    "cq": "23",
+    "mcq": "12"
+   },
+   "10|111": {
+    "cq": "37",
+    "mcq": "15"
+   },
+   "10|154": {
+    "mcq": "12",
+    "prac": "10"
+   },
+   "10|150": {
+    "cq": "22",
+    "mcq": "15"
+   },
+   "10|136": {
+    "cq": "25",
+    "mcq": "4",
+    "prac": "6"
+   },
+   "10|137": {
+    "cq": "11",
+    "mcq": "10",
+    "prac": "9"
+   },
+   "10|138": {
+    "cq": "24",
+    "mcq": "8",
+    "prac": "6"
+   },
+   "10|126": {
+    "cq": "9",
+    "mcq": "5",
+    "prac": "5"
+   }
+  },
+  "rmwjdd7hux33d8": {
+   "10|101": {
+    "cq": "45",
+    "mcq": "20"
+   },
+   "10|102": {
+    "cq": "43",
+    "mcq": "21"
+   },
+   "10|107": {
+    "m": "83"
+   },
+   "10|108": {
+    "m": "52"
+   },
+   "10|109": {
+    "cq": "40",
+    "mcq": "18"
+   },
+   "10|111": {
+    "cq": "34",
+    "mcq": "25"
+   },
+   "10|154": {
+    "mcq": "20",
+    "prac": "19"
+   },
+   "10|150": {
+    "cq": "47",
+    "mcq": "19"
+   },
+   "10|136": {
+    "cq": "37",
+    "mcq": "20",
+    "prac": "14"
+   },
+   "10|137": {
+    "cq": "40",
+    "mcq": "21",
+    "prac": "15"
+   },
+   "10|138": {
+    "cq": "28",
+    "mcq": "13",
+    "prac": "14"
+   },
+   "10|126": {
+    "cq": "33",
+    "mcq": "22",
+    "prac": "21"
+   }
+  },
+  "rmwjdd7hujtmsg": {
+   "10|101": {
+    "cq": "38",
+    "mcq": "12"
+   },
+   "10|102": {
+    "cq": "43",
+    "mcq": "8"
+   },
+   "10|107": {
+    "m": "50"
+   },
+   "10|108": {
+    "m": "40"
+   },
+   "10|109": {
+    "cq": "44",
+    "mcq": "12"
+   },
+   "10|111": {
+    "cq": "18",
+    "mcq": "13"
+   },
+   "10|154": {
+    "mcq": "13",
+    "prac": "16"
+   },
+   "10|127": {
+    "cq": "28",
+    "mcq": "12"
+   },
+   "10|153": {
+    "cq": "18",
+    "mcq": "15"
+   },
+   "10|110": {
+    "cq": "31",
+    "mcq": "12"
+   },
+   "10|140": {
+    "cq": "26",
+    "mcq": "9"
+   },
+   "10|134": {
+    "cq": "29",
+    "mcq": "12",
+    "prac": "14"
+   }
+  },
+  "rmwjdd7hurvvge": {
+   "10|101": {
+    "cq": "52",
+    "mcq": "18"
+   },
+   "10|102": {
+    "cq": "33",
+    "mcq": "16"
+   },
+   "10|107": {
+    "m": "80"
+   },
+   "10|108": {
+    "m": "46"
+   },
+   "10|109": {
+    "cq": "55",
+    "mcq": "14"
+   },
+   "10|111": {
+    "cq": "52",
+    "mcq": "16"
+   },
+   "10|154": {
+    "mcq": "15",
+    "prac": "17"
+   },
+   "10|127": {
+    "cq": "46",
+    "mcq": "16"
+   },
+   "10|153": {
+    "cq": "53",
+    "mcq": "19"
+   },
+   "10|110": {
+    "cq": "45",
+    "mcq": "16"
+   },
+   "10|140": {
+    "cq": "46",
+    "mcq": "16"
+   },
+   "10|134": {
+    "cq": "31",
+    "mcq": "15",
+    "prac": "19"
+   }
+  },
+  "rmwjdd7hu43l64": {
+   "10|101": {
+    "cq": "36",
+    "mcq": "24"
+   },
+   "10|102": {
+    "cq": "50",
+    "mcq": "18"
+   },
+   "10|107": {
+    "m": "57"
+   },
+   "10|108": {
+    "m": "64"
+   },
+   "10|109": {
+    "cq": "57",
+    "mcq": "17"
+   },
+   "10|111": {
+    "cq": "55",
+    "mcq": "16"
+   },
+   "10|154": {
+    "mcq": "20",
+    "prac": "17"
+   },
+   "10|127": {
+    "cq": "40",
+    "mcq": "17"
+   },
+   "10|153": {
+    "cq": "56",
+    "mcq": "21"
+   },
+   "10|110": {
+    "cq": "49",
+    "mcq": "18"
+   },
+   "10|140": {
+    "cq": "42",
+    "mcq": "18"
+   },
+   "10|134": {
+    "cq": "29",
+    "mcq": "12",
+    "prac": "14"
+   }
+  },
+  "rmwjdd7hucf7bc": {
+   "10|101": {
+    "cq": "44",
+    "mcq": "15"
+   },
+   "10|102": {
+    "cq": "32",
+    "mcq": "14"
+   },
+   "10|107": {
+    "m": "34"
+   },
+   "10|108": {
+    "m": "47"
+   },
+   "10|109": {
+    "cq": "44",
+    "mcq": "19"
+   },
+   "10|111": {
+    "cq": "45",
+    "mcq": "10"
+   },
+   "10|154": {
+    "mcq": "12",
+    "prac": "9"
+   },
+   "10|127": {
+    "cq": "24",
+    "mcq": "18"
+   },
+   "10|153": {
+    "cq": "38",
+    "mcq": "16"
+   },
+   "10|110": {
+    "cq": "25",
+    "mcq": "19"
+   },
+   "10|140": {
+    "cq": "35",
+    "mcq": "15"
+   },
+   "10|134": {
+    "cq": "35",
+    "mcq": "18",
+    "prac": "11"
+   }
+  },
+  "rmwjdd7hu6cca2": {
+   "10|101": {
+    "cq": "40",
+    "mcq": "15"
+   },
+   "10|102": {
+    "cq": "39",
+    "mcq": "23"
+   },
+   "10|107": {
+    "m": "85"
+   },
+   "10|108": {
+    "m": "86"
+   },
+   "10|109": {
+    "cq": "49",
+    "mcq": "16"
+   },
+   "10|111": {
+    "cq": "51",
+    "mcq": "21"
+   },
+   "10|154": {
+    "mcq": "18",
+    "prac": "15"
+   },
+   "10|127": {
+    "cq": "37",
+    "mcq": "19"
+   },
+   "10|153": {
+    "cq": "37",
+    "mcq": "26"
+   },
+   "10|110": {
+    "cq": "59",
+    "mcq": "24"
+   },
+   "10|140": {
+    "cq": "36",
+    "mcq": "21"
+   },
+   "10|134": {
+    "cq": "39",
+    "mcq": "16",
+    "prac": "13"
+   }
+  },
+  "rmwjdd7hu2twft": {
+   "10|101": {
+    "cq": "37",
+    "mcq": "16"
+   },
+   "10|102": {
+    "cq": "40",
+    "mcq": "12"
+   },
+   "10|107": {
+    "m": "38"
+   },
+   "10|108": {
+    "m": "50"
+   },
+   "10|109": {
+    "cq": "38",
+    "mcq": "9"
+   },
+   "10|111": {
+    "cq": "18",
+    "mcq": "11"
+   },
+   "10|154": {
+    "mcq": "8",
+    "prac": "15"
+   },
+   "10|127": {
+    "cq": "31",
+    "mcq": "14"
+   },
+   "10|134": {
+    "cq": "26",
+    "mcq": "6",
+    "prac": "15"
+   },
+   "10|146": {
+    "cq": "28",
+    "mcq": "13"
+   },
+   "10|152": {
+    "cq": "34",
+    "mcq": "9"
+   },
+   "10|143": {
+    "cq": "16",
+    "mcq": "16"
+   }
+  },
+  "rmwjdd7huettz9": {
+   "10|101": {
+    "cq": "63",
+    "mcq": "23"
+   },
+   "10|102": {
+    "cq": "48",
+    "mcq": "26"
+   },
+   "10|107": {
+    "m": "79"
+   },
+   "10|108": {
+    "m": "64"
+   },
+   "10|109": {
+    "cq": "50",
+    "mcq": "27"
+   },
+   "10|111": {
+    "cq": "60",
+    "mcq": "18"
+   },
+   "10|154": {
+    "mcq": "16",
+    "prac": "19"
+   },
+   "10|127": {
+    "cq": "43",
+    "mcq": "22"
+   },
+   "10|134": {
+    "cq": "30",
+    "mcq": "24",
+    "prac": "18"
+   },
+   "10|146": {
+    "cq": "59",
+    "mcq": "21"
+   },
+   "10|152": {
+    "cq": "47",
+    "mcq": "21"
+   },
+   "10|143": {
+    "cq": "43",
+    "mcq": "24"
+   }
+  },
+  "rmwjdd7hunysr5": {
+   "10|101": {
+    "cq": "64",
+    "mcq": "18"
+   },
+   "10|102": {
+    "cq": "47",
+    "mcq": "24"
+   },
+   "10|107": {
+    "m": "89"
+   },
+   "10|108": {
+    "m": "93"
+   },
+   "10|109": {
+    "cq": "45",
+    "mcq": "20"
+   },
+   "10|111": {
+    "cq": "48",
+    "mcq": "19"
+   },
+   "10|154": {
+    "mcq": "17",
+    "prac": "21"
+   },
+   "10|127": {
+    "cq": "51",
+    "mcq": "20"
+   },
+   "10|134": {
+    "cq": "33",
+    "mcq": "18",
+    "prac": "15"
+   },
+   "10|146": {
+    "cq": "59",
+    "mcq": "19"
+   },
+   "10|152": {
+    "cq": "68",
+    "mcq": "27"
+   },
+   "10|143": {
+    "cq": "63",
+    "mcq": "18"
+   }
+  },
+  "rmwjdd7hu1i8ia": {
+   "10|101": {
+    "cq": "26",
+    "mcq": "18"
+   },
+   "10|102": {
+    "cq": "36",
+    "mcq": "13"
+   },
+   "10|107": {
+    "m": "60"
+   },
+   "10|108": {
+    "m": "60"
+   },
+   "10|109": {
+    "cq": "20",
+    "mcq": "12"
+   },
+   "10|111": {
+    "cq": "41",
+    "mcq": "18"
+   },
+   "10|154": {
+    "mcq": "13",
+    "prac": "8"
+   },
+   "10|127": {
+    "cq": "20",
+    "mcq": "19"
+   },
+   "10|134": {
+    "cq": "28",
+    "mcq": "6",
+    "prac": "9"
+   },
+   "10|146": {
+    "cq": "24",
+    "mcq": "19"
+   },
+   "10|152": {
+    "cq": "36",
+    "mcq": "17"
+   },
+   "10|143": {
+    "cq": "42",
+    "mcq": "10"
+   }
+  },
+  "rmwjdd7hulec1d": {
+   "10|101": {
+    "cq": "26",
+    "mcq": "12"
+   },
+   "10|102": {
+    "cq": "29",
+    "mcq": "16"
+   },
+   "10|107": {
+    "m": "34"
+   },
+   "10|108": {
+    "m": "46"
+   },
+   "10|109": {
+    "cq": "24",
+    "mcq": "20"
+   },
+   "10|111": {
+    "cq": "26",
+    "mcq": "16"
+   },
+   "10|154": {
+    "mcq": "13",
+    "prac": "12"
+   },
+   "10|127": {
+    "cq": "32",
+    "mcq": "19"
+   },
+   "10|134": {
+    "cq": "21",
+    "mcq": "12",
+    "prac": "15"
+   },
+   "10|146": {
+    "cq": "43",
+    "mcq": "21"
+   },
+   "10|152": {
+    "cq": "37",
+    "mcq": "15"
+   },
+   "10|143": {
+    "cq": "41",
+    "mcq": "14"
+   }
+  },
+  "rmwjdd7hukika0": {
+   "10|101": {
+    "cq": "32",
+    "mcq": "23"
+   },
+   "10|102": {
+    "cq": "42",
+    "mcq": "18"
+   },
+   "10|107": {
+    "m": "70"
+   },
+   "10|108": {
+    "m": "59"
+   },
+   "10|109": {
+    "cq": "48",
+    "mcq": "19"
+   },
+   "10|111": {
+    "cq": "51",
+    "mcq": "21"
+   },
+   "10|154": {
+    "mcq": "14",
+    "prac": "19"
+   },
+   "10|127": {
+    "cq": "28",
+    "mcq": "19"
+   },
+   "10|134": {
+    "cq": "28",
+    "mcq": "18",
+    "prac": "14"
+   },
+   "10|146": {
+    "cq": "30",
+    "mcq": "22"
+   },
+   "10|152": {
+    "cq": "51",
+    "mcq": "23"
+   },
+   "10|143": {
+    "cq": "34",
+    "mcq": "14"
+   }
+  }
+ },
+ "results": {
+  "design": "board"
+ },
+ "steps": {
+  "institution": "done",
+  "classes": "done",
+  "subjects": "done",
+  "teachers": "done",
+  "examsetup": "done",
+  "routine": "done",
+  "students": "done",
+  "seatplan": "done",
+  "duty": "done",
+  "admit": "done",
+  "attendance": "done",
+  "papers": "done",
+  "marks": "done",
+  "results": "done",
+  "documents": "done"
+ },
+ "columnMaps": {
+  "subjects": {
+   "cls": "Class",
+   "group": "Group/Trade",
+   "code": "Subject Code",
+   "name": "Subject Name",
+   "full": "Full Marks",
+   "pass": "Pass Marks",
+   "type": "Type (Compulsory / Elective / Optional)",
+   "duration": "Duration (minutes)",
+   "cq": "CQ Marks",
+   "mcq": "MCQ Marks",
+   "prac": "Practical Marks",
+   "teacher": "Subject Teacher"
+  },
+  "teachers": {
+   "name": "Name",
+   "short": "Short Name (initials)",
+   "designation": "Designation",
+   "subject": "Subject",
+   "mobile": "Mobile",
+   "duty": "Hall Duty (Yes/No)"
+  },
+  "students": {
+   "roll": "Roll",
+   "name": "Name",
+   "father": "Father's Name",
+   "mother": "Mother's Name",
+   "cls": "Class",
+   "group": "Group/Trade",
+   "section": "Section",
+   "session": "Session",
+   "gender": "Gender",
+   "dob": "Date of Birth",
+   "reg": "Registration No",
+   "mobile": "Mobile"
+  }
+ },
+ "seat": {
+  "mode": "mix"
+ },
+ "duty": {}
+}
